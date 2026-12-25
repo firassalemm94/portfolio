@@ -1,0 +1,18 @@
+People hesitate to buy furniture online because they cannot walk around it. In Kursi, they can turn every product with a finger.
+
+What the app does
+- A showroom where each product has its own room and color.
+- Drag to rotate, change the fabric, show the measures.
+- Catalog with search and filters.
+- Cart, address, delivery day and card form.
+- Light and dark themes.
+
+How it is built
+- One Flutter codebase for Android and iOS.
+- Products rendered from 3D models, ready to be replaced by yours.
+- Colors, fonts, corners and animation speed in one configuration file.
+- Automated tests that open the screens.
+
+Kursi is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+
+Do you sell something people want to see from every side? Send me a message.

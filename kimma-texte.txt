@@ -1,0 +1,18 @@
+Kimma helps hikers choose a summit by turning the mountain in their hands.
+
+What the app does
+- 3D mountains to rotate, with the trail and the time of day.
+- Hike page with distance, climb and duration.
+- A live walk screen with progress and next stop.
+- Search by summit, area or difficulty.
+- A log of what you climbed each month.
+
+How it is built
+- One Flutter codebase for Android and iOS.
+- Relief computed in the app, without a 3D engine to install.
+- Colors, fonts, corners and animation speed in one configuration file.
+- Automated tests that open the screens.
+
+Kimma is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+
+Do you have an outdoor or sport app in mind? Send me a message.

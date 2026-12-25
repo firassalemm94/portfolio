@@ -1,0 +1,18 @@
+Sarraf is a banking app that borrows its look from the engravings on banknotes.
+
+What the app does
+- Balance and history on one screen.
+- Send money to a contact with a long press.
+- Several cards, monthly limit and card lock.
+- Spending by month, by category and by day.
+- PIN screen and receipts.
+
+How it is built
+- One Flutter codebase for Android and iOS.
+- Engravings drawn and animated in code.
+- Colors, fonts, corners and animation speed in one configuration file.
+- Automated tests that open the screens.
+
+Sarraf is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+
+Do you have a finance app in mind? Send me a message and tell me who it is for.

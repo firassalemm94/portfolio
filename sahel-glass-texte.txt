@@ -1,0 +1,18 @@
+Sahel is a travel app for short stays in Tunisia, designed around a Liquid Glass interface.
+
+What the app does
+- Discover places by mood: sea, desert, medina or oasis.
+- Place pages with photos, ratings and what to see around.
+- Booking with a calendar, number of travelers and type of stay, total always in view.
+- Upcoming and past trips.
+- Several color themes, with glass blur and tint as settings.
+
+How it is built
+- One Flutter codebase for Android and iOS.
+- Glass that blurs and refracts the photo behind it.
+- Colors, fonts, corners and animation speed in one configuration file.
+- Automated tests that open the screens.
+
+Sahel is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+
+Do you want an app with this kind of finish? Send me a message and tell me what it should do.

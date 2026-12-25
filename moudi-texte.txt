@@ -1,0 +1,18 @@
+Moudi is a mood journal with small daily habits, and characters that change face with you.
+
+What the app does
+- One page a day: mood, title, text, topics and a photo.
+- Calendar, search and filter by mood.
+- Habits with a goal, an icon and a color.
+- A review with streaks, averages and what goes with good or bad days.
+- Guided breathing and an evening reminder.
+- Works offline and syncs when the connection is back.
+
+How it is built
+- One Flutter codebase for Android and iOS.
+- Node.js, Express and MongoDB API with accounts, photos and data export.
+- Automated tests for the app and the API.
+
+Moudi is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+
+Do you need an app with accounts, sync and its own server? Send me a message and tell me about it.

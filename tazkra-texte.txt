@@ -1,0 +1,18 @@
+Tazkra sells concert tickets, and each concert gets its own screen-printed poster.
+
+What the app does
+- Swipe through the posters, or browse by date.
+- Event page with the program and the prices.
+- Seat map to choose where to sit.
+- Payment, then a ticket that prints on screen.
+- Paper-like tickets that tear at the door.
+
+How it is built
+- One Flutter codebase for Android and iOS.
+- Print effects drawn by the app.
+- Colors, fonts, corners and animation speed in one configuration file.
+- Automated tests that open the screens.
+
+Tazkra is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+
+Do you organize events? Send me a message and tell me how you sell your tickets.

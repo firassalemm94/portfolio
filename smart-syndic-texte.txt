@@ -1,0 +1,19 @@
+In many buildings, the manager still collects the monthly fees in cash and tracks everything on paper. Smart Syndic puts payments, complaints and votes in one app.
+
+What the app does
+- The manager sets the fee rules (fixed, by share, equal or by surface) and records full or partial payments.
+- Every payment gets a receipt, sent on WhatsApp or shared as a PDF.
+- Owners see what they paid, what is left to pay and the building's expenses.
+- Residents report a problem with photos and follow its status.
+- General meetings have an agenda and an online vote.
+- The manager sends announcements to the whole building, and residents choose their notifications.
+- Arabic (right to left) and French, light and dark mode.
+
+How it is built
+- One Flutter codebase for Android and iOS, with Provider.
+- Node.js, Express and MongoDB API, with a role for each type of user.
+- Automated tests for the app and the API.
+
+Smart Syndic is my own project and still in progress, so the cost shown is an estimate. It is not on the stores yet. The pictures show the real app with demo data.
+
+Do you need an app with payments, roles or two languages? Send me a message and tell me about it.

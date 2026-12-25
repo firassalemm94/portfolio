@@ -1,0 +1,21 @@
+Dbara answers a question every family asks: what do we cook this week, and what do we need to buy?
+
+What the app does
+- Weekly meal plan: pick the dishes, or let the app fill the empty meals by budget, balance or diet.
+- Shopping list built from the plan, with quantities for the number of people and a reminder the day before if something is missing.
+- 110 recipes, plus the ones users write and share.
+- "Cook with what you have": recipes sorted by the ingredients you still need.
+- Shared plan and shopping list for up to 8 people, who join with a code.
+- Step-by-step cooking mode with timers.
+- Ramadan planning with iftar and shour.
+- The shopping list works offline and syncs later.
+- Light and dark mode.
+
+How it is built
+- One Flutter codebase for Android and iOS, with Riverpod and go_router.
+- Node.js and MongoDB API with user accounts and shared households.
+- Automated tests for the app and the API.
+
+Dbara is my own project, not a client order, so the cost shown is an estimate. It is not on the stores yet. The interface is in French, and the pictures show the real app with demo data.
+
+Do you have an app idea like this one? Send me a message and tell me what it should do.

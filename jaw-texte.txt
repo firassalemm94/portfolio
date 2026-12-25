@@ -1,0 +1,18 @@
+Jaw shows the weather as you would see it from the window: drag the sun and the sky changes hour by hour.
+
+What the app does
+- A sky computed for each place and hour, with clouds, rain and moon.
+- A plain sentence that says what to expect.
+- Ten days as strips of sky.
+- Several places, each with its own landscape.
+- Moon calendar and weather alerts.
+
+How it is built
+- One Flutter codebase for Android and iOS.
+- The sky is a shader that runs on the phone. A weather service can be connected.
+- Colors, fonts, corners and animation speed in one configuration file.
+- Automated tests that open the screens.
+
+Jaw is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+
+Do you want an app where data is a pleasure to read? Send me a message.
