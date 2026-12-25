@@ -5,6 +5,7 @@ const scenes = [...document.querySelectorAll('.scene')];
 const screens = [...document.querySelectorAll('.screen')];
 const themeColor = document.querySelector('meta[name="theme-color"]');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const small = matchMedia('(max-width: 700px), (max-aspect-ratio: 1)');
 const last = scenes.length - 1;
 
 let position = 0;
@@ -12,6 +13,7 @@ let spin = 0;
 let shown = -1;
 let detour = null;
 let focusOn = -1;
+let live = null;
 let frame = 0;
 const tilt = { x: 0, y: 0, toX: 0, toY: 0 };
 
@@ -32,9 +34,38 @@ function mix(from, to, amount) {
   return `rgb(${from.map((channel, i) => Math.round(channel + (to[i] - channel) * amount)).join(' ')})`;
 }
 
+function putDown() {
+  if (!live) return;
+  live.app.remove();
+  live.screen.classList.remove('live');
+  live.link.textContent = live.label;
+  live = null;
+}
+
+function pickUp(link, index) {
+  const screen = screens[index];
+  const app = document.createElement('iframe');
+  app.title = `${scenes[index].querySelector('.name').textContent}, live app`;
+  app.src = link.getAttribute('href');
+  live = { app, screen, link, label: link.textContent };
+  link.textContent = 'Starting the app…';
+  screen.style.setProperty('--fit', screen.clientWidth / 393);
+  app.addEventListener('load', () => {
+    app.contentWindow.addEventListener('flutter-first-frame', () => {
+      app.classList.add('ready');
+      screen.classList.add('live');
+      link.textContent = 'Close the app';
+    }, { once: true });
+  });
+  screen.append(app);
+  Object.assign(tilt, { toX: 0, toY: 0 });
+  wake();
+}
+
 function show(index) {
   if (index === shown) return;
   shown = index;
+  putDown();
   scenes.forEach((scene, i) => scene.classList.toggle('on', i === index));
   screens.forEach((screen, i) => screen.classList.toggle('on', i === index));
   root.style.setProperty('--ink', scenes[index].dataset.ink);
@@ -149,10 +180,26 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
   });
 });
 
+document.querySelectorAll('[data-live]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (small.matches) {
+      history.replaceState(null, '', `#${scenes[shown].id}`);
+      return;
+    }
+    event.preventDefault();
+    if (live) putDown();
+    else pickUp(link, shown);
+  });
+});
+
 addEventListener('scroll', wake, { passive: true });
-addEventListener('resize', wake);
+addEventListener('resize', () => {
+  putDown();
+  wake();
+});
 addEventListener('pointermove', (event) => {
-  if (event.pointerType !== 'mouse') return;
+  if (event.pointerType !== 'mouse' || live) return;
   tilt.toY = (event.clientX / innerWidth - 0.5) * 16;
   tilt.toX = (0.5 - event.clientY / innerHeight) * 10;
   wake();
