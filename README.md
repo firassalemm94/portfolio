@@ -2,6 +2,8 @@
 
 Mobile apps I design and build with Flutter, some with a Node.js and MongoDB API. They are my own projects, shown with demo data.
 
+See it live: https://firassalemm94.github.io/portfolio/
+
 ## Dbara
 
 Dbara answers a question every family asks: what do we cook this week, and what do we need to buy?
