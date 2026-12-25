@@ -1,6 +1,6 @@
 Fripa is a second-hand clothes store where the clothes hang on a line and move like real fabric.
 
-What the app does
+What the template shows
 - Pull a dress, let the wind lift it, take it off the line to buy it.
 - Outfits with the pieces to get the same look.
 - Make an offer on the price.
@@ -13,6 +13,6 @@ How it is built
 - Colors, fonts, corners and animation speed in one configuration file.
 - Automated tests that open the screens.
 
-Fripa is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+Fripa is my own design, not a client order, so the cost shown is an estimate. It is a Flutter template, not a finished app: it runs on sample data, has no server and is not on the stores. The interface is in French, and the pictures show the real template.
 
 Do you have a store that should not look like the others? Send me a message.

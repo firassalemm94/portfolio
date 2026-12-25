@@ -1,6 +1,9 @@
 # Portfolio
 
-Mobile apps I design and build with Flutter, some with a Node.js and MongoDB API. They are my own projects, shown with demo data.
+My own Flutter projects, shown with demo data.
+
+- Full apps with a Node.js and MongoDB server: Dbara, Moudi, and Smart Syndic (still in progress).
+- Templates, with the interface and motion on sample data and no server: all the others.
 
 See it live: https://firassalemm94.github.io/portfolio/
 
@@ -26,6 +29,8 @@ In many buildings, the manager still collects the monthly fees in cash and track
 
 ## Sahel
 
+Flutter template, sample data, no server.
+
 Sahel is a travel app for short stays in Tunisia, designed around a Liquid Glass interface.
 
 ![Sahel](sahel-glass-1-cover.png)
@@ -35,6 +40,8 @@ Sahel is a travel app for short stays in Tunisia, designed around a Liquid Glass
 [Full description](sahel-glass-texte.txt)
 
 ## Kursi
+
+Flutter template, sample data, no server.
 
 People hesitate to buy furniture online because they cannot walk around it. In Kursi, they can turn every product with a finger.
 
@@ -56,6 +63,8 @@ Moudi is a mood journal with small daily habits, and characters that change face
 
 ## Tazkra
 
+Flutter template, sample data, no server.
+
 Tazkra sells concert tickets, and each concert gets its own screen-printed poster.
 
 ![Tazkra](tazkra-1-cover.png)
@@ -65,6 +74,8 @@ Tazkra sells concert tickets, and each concert gets its own screen-printed poste
 [Full description](tazkra-texte.txt)
 
 ## Sarraf
+
+Flutter template, sample data, no server.
 
 Sarraf is a banking app that borrows its look from the engravings on banknotes.
 
@@ -76,6 +87,8 @@ Sarraf is a banking app that borrows its look from the engravings on banknotes.
 
 ## Mida
 
+Flutter template, sample data, no server.
+
 In Mida the dish comes first: swipe the table and the plate, the cloth and the colors change.
 
 ![Mida](mida-1-cover.png)
@@ -85,6 +98,8 @@ In Mida the dish comes first: swipe the table and the plate, the cloth and the c
 [Full description](mida-texte.txt)
 
 ## Kimma
+
+Flutter template, sample data, no server.
 
 Kimma helps hikers choose a summit by turning the mountain in their hands.
 
@@ -96,6 +111,8 @@ Kimma helps hikers choose a summit by turning the mountain in their hands.
 
 ## Sekka
 
+Flutter template, sample data, no server.
+
 Sekka is the app a courier keeps open all day: the round, the road and the earnings.
 
 ![Sekka](sekka-1-cover.png)
@@ -105,6 +122,8 @@ Sekka is the app a courier keeps open all day: the round, the road and the earni
 [Full description](sekka-texte.txt)
 
 ## Chrit
+
+Flutter template, sample data, no server.
 
 Chrit is a music player that brings back the cassette: a shelf of tapes, two sides and a label written by hand.
 
@@ -116,6 +135,8 @@ Chrit is a music player that brings back the cassette: a shelf of tapes, two sid
 
 ## Jaw
 
+Flutter template, sample data, no server.
+
 Jaw shows the weather as you would see it from the window: drag the sun and the sky changes hour by hour.
 
 ![Jaw](jaw-1-cover.png)
@@ -125,6 +146,8 @@ Jaw shows the weather as you would see it from the window: drag the sun and the 
 [Full description](jaw-texte.txt)
 
 ## Fripa
+
+Flutter template, sample data, no server.
 
 Fripa is a second-hand clothes store where the clothes hang on a line and move like real fabric.
 

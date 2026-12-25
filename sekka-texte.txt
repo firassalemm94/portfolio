@@ -1,6 +1,6 @@
 Sekka is the app a courier keeps open all day: the round, the road and the earnings.
 
-What the app does
+What the template shows
 - Delivery offers to accept or refuse.
 - The round with stops in order and time slots.
 - Turn-by-turn screen in a 3D city.
@@ -13,6 +13,6 @@ How it is built
 - Colors, fonts, corners and animation speed in one configuration file.
 - Automated tests that open the screens.
 
-Sekka is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+Sekka is my own design, not a client order, so the cost shown is an estimate. It is a Flutter template, not a finished app: it runs on sample data, has no server and is not on the stores. The interface is in French, and the pictures show the real template.
 
 Do you need an app for your drivers? Send me a message and tell me how you deliver.

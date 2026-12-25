@@ -1,6 +1,6 @@
 Chrit is a music player that brings back the cassette: a shelf of tapes, two sides and a label written by hand.
 
-What the app does
+What the template shows
 - A shelf where each tape slides out.
 - A player with turning reels, counter and needle.
 - A tape maker: length, both sides, title and note.
@@ -13,6 +13,6 @@ How it is built
 - Colors, fonts, corners and animation speed in one configuration file.
 - Automated tests that open the screens.
 
-Chrit is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+Chrit is my own design, not a client order, so the cost shown is an estimate. It is a Flutter template, not a finished app: it runs on sample data, has no server and is not on the stores. The interface is in French, and the pictures show the real template.
 
 Do you have a music or audio app in mind? Send me a message.

@@ -51,16 +51,16 @@ function putDown() {
 function pickUp(link, index) {
   const screen = screens[index];
   const app = document.createElement('iframe');
-  app.title = `${scenes[index].querySelector('.name').textContent}, live app`;
+  app.title = `${scenes[index].querySelector('.name').textContent}, live demo`;
   app.src = link.getAttribute('href');
   live = { app, screen, link, label: link.textContent };
-  link.textContent = 'Starting the app…';
+  link.textContent = 'Starting…';
   screen.style.setProperty('--fit', screen.clientWidth / 393);
   app.addEventListener('load', () => {
     app.contentWindow.addEventListener('flutter-first-frame', () => {
       app.classList.add('ready');
       screen.classList.add('live');
-      link.textContent = 'Close the app';
+      link.textContent = 'Close the demo';
     }, { once: true });
   });
   screen.append(app);

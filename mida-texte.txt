@@ -1,6 +1,6 @@
 In Mida the dish comes first: swipe the table and the plate, the cloth and the colors change.
 
-What the app does
+What the template shows
 - Menu with one full screen for each dish.
 - Portion size and extras, with the price updated as you choose.
 - Cart with tip and cutlery options.
@@ -13,6 +13,6 @@ How it is built
 - Colors, fonts, corners and animation speed in one configuration file.
 - Automated tests that open the screens.
 
-Mida is my own design, not a client order, so the cost shown is an estimate. It runs on demo data and is not on the stores. The interface is in French, and the pictures show the real app.
+Mida is my own design, not a client order, so the cost shown is an estimate. It is a Flutter template, not a finished app: it runs on sample data, has no server and is not on the stores. The interface is in French, and the pictures show the real template.
 
 Do you run a restaurant? Send me a message and tell me how you take orders today.
