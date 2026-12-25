@@ -11,11 +11,17 @@
 body { margin: 0; background: #10162b; }
 .back { position: fixed; z-index: 10; top: 9px; left: 50%; translate: -50%; padding: 8px 16px; border-radius: 99px; background: #10162b; color: #fff; font: 600 14px/20px system-ui, sans-serif; text-decoration: none; }
 .framed .back { display: none; }
+.start { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; color: #fff; font: 600 17px/1.4 system-ui, sans-serif; }
+.start img { width: 96px; height: 96px; border-radius: 26%; animation: beat 1.2s ease-in-out infinite alternate; }
+@keyframes beat { to { transform: scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { .start img { animation: none; } }
 </style>
-<script>if (window.top !== window) document.documentElement.classList.add('framed');</script>
+<script>if (window.top !== window) document.documentElement.classList.add('framed');
+addEventListener('flutter-first-frame', () => document.querySelector('.start').remove());</script>
 </head>
 <body>
 <a class="back" href="../../#moudi" lang="en">Back to portfolio</a>
+<div class="start" lang="en" role="status"><img src="../../images/icons/moudi.webp" alt="">Starting Moudi…</div>
 <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

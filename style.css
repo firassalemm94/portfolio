@@ -140,6 +140,18 @@ noscript p { position: fixed; bottom: 0; padding: 1.5rem 4vw; }
   .craft { grid-template-columns: 1fr; padding-bottom: 3rem; }
 }
 
+@media (max-height: 520px) and (min-aspect-ratio: 1) {
+  .bar { padding-block: .3rem; }
+  .scene { padding: 2.8rem 0 .6rem; }
+  .name { font-size: min(10vw, 19vh); }
+  .scene > p { margin-top: 1rem; font-size: 1rem; max-width: 44ch; }
+  .open { margin-top: .7rem; padding: .55rem 1.1rem; }
+  .space { right: 15vw; --h: 86vh; top: 52%; }
+  .turner { left: auto; right: 3.5vw; bottom: auto; top: 52%; translate: 0 -50%; flex-direction: column; }
+  .turner button, .turner button:last-child { min-width: 0; width: 56px; height: 56px; padding: 0; }
+  .turner span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .app, .app[open], .launcher img { animation: none; transition: none; }
 }

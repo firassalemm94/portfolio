@@ -6,7 +6,7 @@ const screens = [...document.querySelectorAll('.screen')];
 const [backward, forward] = document.querySelectorAll('[data-turn]');
 const themeColor = document.querySelector('meta[name="theme-color"]');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
-const small = matchMedia('(max-width: 700px), (max-aspect-ratio: 1)');
+const small = matchMedia('(max-width: 700px), (max-height: 520px)');
 const last = scenes.length - 1;
 
 let position = 0;
@@ -16,6 +16,7 @@ let detour = null;
 let focusOn = -1;
 let live = null;
 let frame = 0;
+let view = { width: innerWidth, height: innerHeight, step: 0 };
 const tilt = { x: 0, y: 0, toX: 0, toY: 0 };
 
 const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
@@ -235,9 +236,18 @@ addEventListener('pointerup', (event) => {
   if (Math.abs(moved) > 40) turn(moved < 0 ? 1 : -1);
 });
 
-addEventListener('scroll', wake, { passive: true });
+addEventListener('scroll', () => {
+  if (innerWidth === view.width && innerHeight === view.height) view.step = scrollY / stepHeight();
+  wake();
+}, { passive: true });
 addEventListener('resize', () => {
-  putDown();
+  const moved = innerWidth !== view.width || Math.abs(innerHeight - view.height) > 160;
+  if (moved) {
+    const step = Math.round(view.step);
+    putDown();
+    scrollTo({ top: step * stepHeight(), behavior: 'instant' });
+    view = { width: innerWidth, height: innerHeight, step };
+  }
   wake();
 });
 addEventListener('pointermove', (event) => {
@@ -251,6 +261,7 @@ root.style.setProperty('--steps', last);
 const linked = scenes.findIndex((scene) => `#${scene.id}` === location.hash);
 if (linked > 0) scrollTo({ top: linked * stepHeight(), behavior: 'instant' });
 position = target();
+view.step = position;
 spin = calm.matches ? 0 : 2;
 paint();
 wake();
