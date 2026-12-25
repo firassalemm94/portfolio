@@ -174,8 +174,8 @@ function turn(offset) {
   wake();
 }
 
-function setUpDialog(dialog) {
-  const reel = dialog.querySelector('.reel');
+function setUpReel(reel) {
+  const dialog = reel.closest('dialog');
   const slides = [...reel.children];
   const [previous, next] = dialog.querySelectorAll('.nav button');
   const count = dialog.querySelector('.nav span');
@@ -198,10 +198,12 @@ function setUpDialog(dialog) {
   }, { passive: true });
   previous.addEventListener('click', () => move(-1));
   next.addEventListener('click', () => move(1));
-  dialog.querySelector('.close').addEventListener('click', () => dialog.close());
 }
 
-document.querySelectorAll('dialog').forEach(setUpDialog);
+document.querySelectorAll('.reel').forEach(setUpReel);
+document.querySelectorAll('.close').forEach((button) => {
+  button.addEventListener('click', () => button.closest('dialog').close());
+});
 document.querySelectorAll('[data-open]').forEach((button) => {
   button.addEventListener('click', () => {
     const dialog = document.getElementById(button.dataset.open);

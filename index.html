@@ -16,8 +16,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
 <link rel="stylesheet" href="fonts.css?v=7e8b670d">
-<link rel="stylesheet" href="style.css?v=61f06dbe">
-<script src="main.js?v=8412b55f" defer></script>
+<link rel="stylesheet" href="style.css?v=2aebbd60">
+<script src="main.js?v=f489f684" defer></script>
 </head>
 <body>
 <header><nav class="bar" aria-label="Sections"><a href="#home">All apps</a><a href="#work">Experience</a><a href="#contact">Contact</a></nav></header>
@@ -95,7 +95,7 @@
 <section class="scene" id="work" data-bg="#7fddb4" data-ink="#10162b" aria-labelledby="work-t">
 <h2 id="work-t" class="name" tabindex="-1">At <br>work</h2>
 <p>Flutter and full stack developer at X-point since August 2021. I build client apps, their API and their releases on both stores.</p>
-<div class="actions"><a class="open" href="cv.html">Read my CV</a><a class="open quiet" href="Firas-Salem-CV.pdf" download>Get the PDF</a></div>
+<div class="actions"><button type="button" class="open" data-open="workpoint-more">See Workpoint</button><a class="open quiet" href="cv.html">My CV</a><a class="open quiet" href="Firas-Salem-CV.pdf" download aria-label="PDF of my CV">PDF</a></div>
 </section>
 <section class="scene" id="contact" data-bg="#f8cb4b" data-ink="#10162b" aria-labelledby="contact-t">
 <h2 id="contact-t" class="name" tabindex="-1">Your <br>app</h2>
@@ -119,7 +119,7 @@
 <div class="screen"><img src="images/screens/chrit.webp" width="548" height="1192" alt="Chrit running on a phone" decoding="async"></div>
 <div class="screen"><img src="images/screens/fripa.webp" width="548" height="1192" alt="Fripa running on a phone" decoding="async"></div>
 <div class="screen"><img src="images/screens/jaw.webp" width="548" height="1192" alt="Jaw running on a phone" decoding="async"></div>
-<div class="screen jobs"><ul><li style="--bg:#0e1b4d;--ink:#fff"><strong>Workpoint</strong>Hybrid work for companies: desks booked on a floor plan, leave, remote days, missions and parking.</li><li style="--bg:#ffc21a;--ink:#10162b"><strong>Delivery app</strong>Works without a network, then sends everything when it comes back.</li><li style="--bg:#ffd9e6;--ink:#10162b"><strong>React platforms</strong>Dashboards and business tools for several clients.</li></ul><p>Client apps, so no screenshots here.</p></div>
+<div class="screen jobs"><ul><li style="--bg:#0e1b4d;--ink:#fff"><strong>Workpoint</strong>One app for many client companies: desk booking, leave, posts, chat, engagement and carpooling.</li><li style="--bg:#ffc21a;--ink:#10162b"><strong>Delivery app</strong>Works without a network, then sends everything when it comes back.</li><li style="--bg:#ffd9e6;--ink:#10162b"><strong>React platforms</strong>Dashboards and business tools for several clients.</li></ul><p>Client apps, so no screenshots here.</p></div>
 <div class="screen reach"><nav aria-label="Contact"><a href="mailto:firassalemm@gmail.com" style="--bg:#ff3e5f;--ink:#10162b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>Email</a><a href="https://wa.me/21695819165" style="--bg:#7fddb4;--ink:#10162b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.500 19zM9 9c0 3.500 2.500 6 6 6l1-2-2-1-1 1c-1-.5-1.500-1-2-2l1-1-1-2z"/></svg>WhatsApp</a><a href="https://www.linkedin.com/in/firas-salem-865612191/" style="--bg:#a9d6ef;--ink:#10162b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10v9M5 5.500v.1M10 19v-9M10 14c0-5 8-5.500 8 0v5"/></svg>LinkedIn</a><a href="https://github.com/firassalemm94" style="--bg:#bba8ff;--ink:#10162b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>GitHub</a></nav></div>
 </div>
 </div></div>
@@ -129,6 +129,17 @@
 </div>
 </div>
 </main>
+<dialog class="app" id="workpoint-more" style="--bg:#0e1b4d;--ink:#fff" aria-labelledby="workpoint-m">
+<button type="button" class="close" aria-label="Close Workpoint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="text"><div><h2 id="workpoint-m">Workpoint</h2><p class="lead">One app for the working day: the office, the team and the way to get there.</p><p>Client app, so no screenshots here.</p></div>
+<div><h3>One app, many clients</h3><ul><li>Each company enters its activation code, and the app connects to that company&#39;s own server.</li><li>Users, rules and data stay separate from one client to the next.</li></ul></div>
+<div><h3>Office and time off</h3><ul><li>Desks and meeting rooms booked on a floor plan.</li><li>Leave, remote work and mission requests, with approvals by notification.</li><li>Parking spaces.</li></ul></div>
+<div><h3>Posts and chat</h3><ul><li>News feed with comments, and stories in photo or video.</li><li>Communities that people join, each with its own chat.</li><li>Live messages with photos, videos and voice notes.</li></ul></div>
+<div><h3>Engagement</h3><ul><li>Initiatives that employees create and join.</li><li>Votes and quizzes.</li><li>Badges, and rewards to redeem.</li></ul></div>
+<div><h3>Carpooling</h3><ul><li>A driver publishes a trip to or from the office.</li><li>Colleagues search, choose a pickup point and book.</li><li>Route on the map, trip history and a wallet.</li></ul></div>
+</div>
+<div class="craft"><div><h3>My part</h3><p>Main Flutter developer, from the screens to the releases on both stores.</p></div><div><h3>Under the hood</h3><p>Chat runs on a live socket. Trips use Google Maps for the route and the pickup points.</p></div></div>
+</dialog>
 <dialog class="app" id="sahel-glass-more" style="--bg:#07284d;--ink:#fff" aria-labelledby="sahel-glass-m">
 <button type="button" class="close" aria-label="Close Sahel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <div class="reel" tabindex="0" role="group" aria-label="Sahel screens">

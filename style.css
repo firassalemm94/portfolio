@@ -69,6 +69,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .jobs { display: flex; flex-direction: column; padding: 19% 6% 9%; font-size: calc(var(--h) * .0195); line-height: 1.35; }
 .jobs ul { flex: 1; display: flex; flex-direction: column; gap: 2.5%; }
 .jobs li { flex: 1; margin: 0; padding: 7%; display: flex; flex-direction: column; justify-content: space-between; border-radius: calc(var(--h) * .03); background: var(--bg); color: var(--ink); }
+.jobs li:first-child { flex: 1.35; }
 .jobs strong { font-size: calc(var(--h) * .034); line-height: 1.1; font-weight: 750; font-stretch: 112%; letter-spacing: -.02em; }
 .jobs p { margin-top: 5%; text-align: center; }
 .reach svg { width: calc(var(--h) * .055); }
@@ -90,6 +91,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round
 .nav button { width: 48px; height: 48px; display: grid; place-items: center; border: 2px solid; border-radius: 50%; background: none; }
 .nav button:disabled { opacity: .35; cursor: default; }
 .text { width: min(1200px, 100% - 3rem); margin-inline: auto; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 2rem 3.5rem; padding: 2.5rem 0 4rem; }
+.close + .text { padding-top: 5.5rem; }
 .text h2 { font-size: 2.8rem; line-height: 1; font-weight: 800; font-stretch: 125%; letter-spacing: -.035em; margin-bottom: 1rem; }
 .text h3, .craft h3, .system h3 { font-size: 1.0625rem; font-weight: 700; margin-bottom: .5rem; }
 .craft, .system { width: min(1200px, 100% - 3rem); margin-inline: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3.5rem; padding-bottom: 4rem; }
@@ -123,6 +125,7 @@ noscript p { position: fixed; bottom: 0; padding: 1.5rem 4vw; }
   .scene > p { margin-top: auto; font-size: 1.05rem; max-width: 40ch; }
   .open { margin-top: .8rem; padding: .7rem 1.1rem; }
   .actions { gap: 0 .6rem; }
+  .actions .open { padding-inline: .85rem; }
   .themes { gap: 1rem .8rem; }
   .themes i { width: 1.85rem; }
   .turner { inset: 47% 3.5vw auto; translate: 0 -50%; justify-content: space-between; pointer-events: none; }
