@@ -4,6 +4,8 @@ const phone = document.querySelector('.phone');
 const scenes = [...document.querySelectorAll('.scene')];
 const screens = [...document.querySelectorAll('.screen')];
 const [backward, forward] = document.querySelectorAll('[data-turn]');
+const bar = document.querySelector('.bar');
+const sections = [...bar.children];
 const themeColor = document.querySelector('meta[name="theme-color"]');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const small = matchMedia('(max-width: 700px), (max-height: 520px)');
@@ -64,6 +66,17 @@ function pickUp(link, index) {
   wake();
 }
 
+function mark(index) {
+  const { id } = scenes[index];
+  const active = sections.find((link) => link.hash === `#${id}`) || sections[0];
+  sections.forEach((link) => {
+    if (link === active) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  });
+  bar.style.setProperty('--at', `${active.offsetLeft}px`);
+  bar.style.setProperty('--pill', `${active.offsetWidth}px`);
+}
+
 function label() {
   const following = scenes[shown + 1];
   backward.disabled = shown === 0;
@@ -80,6 +93,7 @@ function show(index) {
   screens.forEach((screen, i) => screen.classList.toggle('on', i === index));
   root.style.setProperty('--ink', scenes[index].dataset.ink);
   label();
+  mark(index);
 }
 
 function paint() {
@@ -144,6 +158,7 @@ function goTo(index) {
   }
   scrollTo({ top: index * stepHeight(), behavior: 'instant' });
   focusOn = index;
+  mark(index);
   wake();
 }
 
@@ -248,6 +263,7 @@ addEventListener('resize', () => {
     scrollTo({ top: step * stepHeight(), behavior: 'instant' });
     view = { width: innerWidth, height: innerHeight, step };
   }
+  mark(shown);
   wake();
 });
 addEventListener('pointermove', (event) => {
@@ -265,3 +281,4 @@ view.step = position;
 spin = calm.matches ? 0 : 2;
 paint();
 wake();
+document.fonts.ready.then(() => mark(shown));
