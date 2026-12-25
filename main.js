@@ -3,6 +3,7 @@ const track = document.querySelector('.track');
 const phone = document.querySelector('.phone');
 const scenes = [...document.querySelectorAll('.scene')];
 const screens = [...document.querySelectorAll('.screen')];
+const [backward, forward] = document.querySelectorAll('[data-turn]');
 const themeColor = document.querySelector('meta[name="theme-color"]');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const small = matchMedia('(max-width: 700px), (max-aspect-ratio: 1)');
@@ -62,6 +63,14 @@ function pickUp(link, index) {
   wake();
 }
 
+function label() {
+  const following = scenes[shown + 1];
+  backward.disabled = shown === 0;
+  forward.querySelector('span').textContent = following
+    ? `Next: ${following.querySelector('.name').textContent}`
+    : 'Back to start';
+}
+
 function show(index) {
   if (index === shown) return;
   shown = index;
@@ -69,6 +78,7 @@ function show(index) {
   scenes.forEach((scene, i) => scene.classList.toggle('on', i === index));
   screens.forEach((screen, i) => screen.classList.toggle('on', i === index));
   root.style.setProperty('--ink', scenes[index].dataset.ink);
+  label();
 }
 
 function paint() {
@@ -136,6 +146,14 @@ function goTo(index) {
   wake();
 }
 
+function turn(offset) {
+  const next = Math.round(scrollY / stepHeight()) + offset;
+  if (next < 0) return;
+  if (next > last) goTo(0);
+  else scrollTo({ top: next * stepHeight(), behavior: 'instant' });
+  wake();
+}
+
 function setUpDialog(dialog) {
   const reel = dialog.querySelector('.reel');
   const slides = [...reel.children];
@@ -191,6 +209,30 @@ document.querySelectorAll('[data-live]').forEach((link) => {
     if (live) putDown();
     else pickUp(link, shown);
   });
+});
+
+[backward, forward].forEach((button) => {
+  button.addEventListener('click', () => turn(Number(button.dataset.turn)));
+});
+
+addEventListener('keydown', (event) => {
+  if (document.querySelector('dialog[open]')) return;
+  if (event.key === 'ArrowRight') turn(1);
+  if (event.key === 'ArrowLeft') turn(-1);
+});
+
+let grab = null;
+phone.addEventListener('pointerdown', (event) => {
+  grab = event.pointerType === 'mouse' ? null : event.clientX;
+});
+addEventListener('pointercancel', () => {
+  grab = null;
+});
+addEventListener('pointerup', (event) => {
+  if (grab === null) return;
+  const moved = event.clientX - grab;
+  grab = null;
+  if (Math.abs(moved) > 40) turn(moved < 0 ? 1 : -1);
 });
 
 addEventListener('scroll', wake, { passive: true });
