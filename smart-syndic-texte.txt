@@ -14,6 +14,6 @@ How it is built
 - Node.js, Express and MongoDB API, with a role for each type of user.
 - Automated tests for the app and the API.
 
-Smart Syndic is my own project and still in progress, so the cost shown is an estimate. It is not on the stores yet. The pictures show the real app with demo data.
+Smart Syndic is my own project and still in progress. It is not on the stores yet. The pictures show the real app with demo data.
 
 Do you need an app with payments, roles or two languages? Send me a message and tell me about it.

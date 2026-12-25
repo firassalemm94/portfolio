@@ -13,6 +13,6 @@ How it is built
 - Colors, fonts, corners and animation speed in one configuration file.
 - Automated tests that open the screens.
 
-Sarraf is my own design, not a client order, so the cost shown is an estimate. It is a Flutter template, not a finished app: it runs on sample data, has no server and is not on the stores. The interface is in French, and the pictures show the real template.
+Sarraf is my own design, not a client order. It is a Flutter template, not a finished app: it runs on sample data, has no server and is not on the stores. The interface is in French, and the pictures show the real template.
 
 Do you have a finance app in mind? Send me a message and tell me who it is for.

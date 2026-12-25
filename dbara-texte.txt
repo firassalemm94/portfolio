@@ -16,6 +16,6 @@ How it is built
 - Node.js and MongoDB API with user accounts and shared households.
 - Automated tests for the app and the API.
 
-Dbara is my own project, not a client order, so the cost shown is an estimate. It is not on the stores yet. The interface is in French, and the pictures show the real app with demo data.
+Dbara is my own project, not a client order. It is not on the stores yet. The interface is in French, and the pictures show the real app with demo data.
 
 Do you have an app idea like this one? Send me a message and tell me what it should do.
