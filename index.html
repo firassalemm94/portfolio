@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firas Salem, Flutter developer</title>
+<meta name="description" content="Mobile apps designed and built with Flutter, some with their own Node.js and MongoDB API.">
+<meta property="og:title" content="Firas Salem, Flutter developer">
+<meta property="og:description" content="Mobile apps designed and built with Flutter, some with their own Node.js and MongoDB API.">
+<meta property="og:image" content="https://firassalemm94.github.io/portfolio/tazkra-1-cover.png">
+<meta property="og:url" content="https://firassalemm94.github.io/portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff3e5f'/%3E%3Crect x='10' y='5' width='12' height='22' rx='3' fill='%2310162b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1.0625rem/1.55 Archivo,system-ui,sans-serif;color:#10162b;background:#fff}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.reel:focus-visible{outline-offset:-6px}
+.intro,.text,footer{width:min(1200px,100% - 3rem);margin-inline:auto}
+.intro{padding:clamp(2.5rem,7vw,5.5rem) 0 clamp(2rem,4vw,3.5rem)}
+h1{font-size:clamp(2.4rem,6.6vw,5.4rem);line-height:1;font-weight:750;font-stretch:112%;letter-spacing:-.035em;max-width:15ch;text-wrap:balance}
+.intro p{margin-top:1.5rem;max-width:58ch;font-size:1.2rem}
+.wall{display:flex;flex-wrap:wrap}
+.wall a{flex:1 1 auto;padding:1.1rem 1.5rem 1.3rem;background:var(--bg);color:var(--ink);text-decoration:none;font-size:clamp(1.5rem,3.3vw,2.9rem);line-height:1.1;font-weight:750;font-stretch:112%;letter-spacing:-.03em}
+.wall a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.15em}
+.wall a:focus-visible{outline-offset:-6px}
+.app{background:var(--bg);color:var(--ink);transition:background-color .35s,color .35s}
+.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;background:var(--bg);color:var(--ink)}
+.reel img{display:block;width:min(1200px,100%,118vh);height:auto;margin:auto}
+.reel figcaption{display:none}
+.nav{display:flex;align-items:center;justify-content:center;gap:1rem;padding:.5rem;font-variant-numeric:tabular-nums}
+.nav button{width:48px;height:48px;border:2px solid;border-radius:50%;background:none;color:inherit;cursor:pointer;display:grid;place-items:center}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav svg{width:22px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.text{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem 3.5rem;padding:2.5rem 0 5rem}
+h2{font-size:2.6rem;line-height:1.05;font-weight:750;font-stretch:112%;letter-spacing:-.03em;margin-bottom:.9rem}
+.lead{font-size:1.3rem;line-height:1.4;max-width:34ch}
+.lead+p{margin-top:.8rem}
+h3{font-size:1.0625rem;font-weight:700;margin-bottom:.5rem}
+ul{list-style:none;padding:0}
+li+li{margin-top:.5rem}
+footer{padding:4.5rem 0}
+footer h2{max-width:18ch}
+footer p{max-width:58ch}
+footer p+p{margin-top:.8rem}
+@media(max-width:1000px){.text{grid-template-columns:1fr 1fr}.text>:first-child{grid-column:1/-1}}
+@media(max-width:700px){
+.reel img{width:100%;aspect-ratio:.81;object-fit:cover;object-position:right}
+.reel figcaption{display:block;padding:0 1.5rem .8rem;text-align:center;font-weight:600}
+.text{grid-template-columns:1fr;padding:1.5rem 0 3.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.app{transition:none}}
+</style>
+</head>
+<body>
+<header class="intro">
+<h1>Firas Salem builds mobile apps with Flutter</h1>
+<p>Here are 13 of them, for Android and iOS, some with their own Node.js and MongoDB API. They are my own projects, not client orders. The pictures show the real apps with demo data, mostly in French.</p>
+</header>
+<nav class="wall" aria-label="Apps">
+<a href="#sahel-glass" style="--bg:#07284d;--ink:#fff">Sahel</a>
+<a href="#dbara" style="--bg:#1f4d36;--ink:#fff">Dbara</a>
+<a href="#tazkra" style="--bg:#ff3e5f;--ink:#10162b">Tazkra</a>
+<a href="#smart-syndic" style="--bg:#0d47a1;--ink:#fff">Smart Syndic</a>
+<a href="#kursi-3d" style="--bg:#f8cb4b;--ink:#10162b">Kursi</a>
+<a href="#moudi" style="--bg:#bba8ff;--ink:#10162b">Moudi</a>
+<a href="#sarraf" style="--bg:#053b30;--ink:#fff">Sarraf</a>
+<a href="#mida" style="--bg:#d9331f;--ink:#fff">Mida</a>
+<a href="#kimma" style="--bg:#a9d6ef;--ink:#10162b">Kimma</a>
+<a href="#sekka" style="--bg:#2a1650;--ink:#fff">Sekka</a>
+<a href="#chrit" style="--bg:#2f55ab;--ink:#fff">Chrit</a>
+<a href="#fripa" style="--bg:#fab6cf;--ink:#10162b">Fripa</a>
+<a href="#jaw" style="--bg:#a8d8f3;--ink:#10162b">Jaw</a>
+</nav>
+<main>
+<section class="app" id="sahel-glass" style="--bg:#07284d;--ink:#fff" aria-labelledby="sahel-glass-t">
+<div class="reel" tabindex="0" role="group" aria-label="Sahel screens">
+<figure style="--bg:#07284d;--ink:#fff"><img src="images/sahel-glass-1-cover-1600.webp" srcset="images/sahel-glass-1-cover-800.webp 800w, images/sahel-glass-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Sahel: Travel app with a Liquid Glass interface"  decoding="async"><figcaption>Travel app with a Liquid Glass interface</figcaption></figure>
+<figure style="--bg:#07284d;--ink:#fff"><img src="images/sahel-glass-2-1600.webp" srcset="images/sahel-glass-2-800.webp 800w, images/sahel-glass-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Sahel: Glass that bends the photo behind it" loading="lazy" decoding="async"><figcaption>Glass that bends the photo behind it</figcaption></figure>
+<figure style="--bg:#07284d;--ink:#fff"><img src="images/sahel-glass-3-1600.webp" srcset="images/sahel-glass-3-800.webp 800w, images/sahel-glass-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Sahel: Pick the dates, see the price" loading="lazy" decoding="async"><figcaption>Pick the dates, see the price</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Sahel screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Sahel screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="sahel-glass-t">Sahel</h2><p class="lead">Sahel is a travel app for short stays in Tunisia, designed around a Liquid Glass interface.</p></div>
+<div><h3>What it does</h3><ul><li>Discover places by mood: sea, desert, medina or oasis.</li><li>Place pages with photos, ratings and what to see around.</li><li>Booking with a calendar, number of travelers and type of stay, total always in view.</li><li>Upcoming and past trips.</li><li>Several color themes, with glass blur and tint as settings.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>Glass that blurs and refracts the photo behind it.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+<section class="app" id="dbara" style="--bg:#1f4d36;--ink:#fff" aria-labelledby="dbara-t">
+<div class="reel" tabindex="0" role="group" aria-label="Dbara screens">
+<figure style="--bg:#1f4d36;--ink:#fff"><img src="images/dbara-1-cover-1600.webp" srcset="images/dbara-1-cover-800.webp 800w, images/dbara-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Dbara: Meal planner and shopping list app" loading="lazy" decoding="async"><figcaption>Meal planner and shopping list app</figcaption></figure>
+<figure style="--bg:#fbe3a6;--ink:#10162b"><img src="images/dbara-2-planning-1600.webp" srcset="images/dbara-2-planning-800.webp 800w, images/dbara-2-planning-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Dbara: Plan a week of meals" loading="lazy" decoding="async"><figcaption>Plan a week of meals</figcaption></figure>
+<figure style="--bg:#d3eadb;--ink:#10162b"><img src="images/dbara-3-shopping-1600.webp" srcset="images/dbara-3-shopping-800.webp 800w, images/dbara-3-shopping-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Dbara: The shopping list is ready" loading="lazy" decoding="async"><figcaption>The shopping list is ready</figcaption></figure>
+<figure style="--bg:#f2b33d;--ink:#10162b"><img src="images/dbara-4-recipes-1600.webp" srcset="images/dbara-4-recipes-800.webp 800w, images/dbara-4-recipes-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Dbara: Cook with what you have" loading="lazy" decoding="async"><figcaption>Cook with what you have</figcaption></figure>
+<figure style="--bg:#17402c;--ink:#fff"><img src="images/dbara-5-household-1600.webp" srcset="images/dbara-5-household-800.webp 800w, images/dbara-5-household-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Dbara: One plan for the whole family" loading="lazy" decoding="async"><figcaption>One plan for the whole family</figcaption></figure>
+<figure style="--bg:#fbe2a4;--ink:#10162b"><img src="images/dbara-6-1600.webp" srcset="images/dbara-6-800.webp 800w, images/dbara-6-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Dbara: Cook step by step, with timers" loading="lazy" decoding="async"><figcaption>Cook step by step, with timers</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Dbara screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 6</span><button type="button" data-d="1" aria-label="Next Dbara screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="dbara-t">Dbara</h2><p class="lead">Dbara answers a question every family asks: what do we cook this week, and what do we need to buy?</p></div>
+<div><h3>What it does</h3><ul><li>Weekly meal plan: pick the dishes, or let the app fill the empty meals by budget, balance or diet.</li><li>Shopping list built from the plan, with quantities for the number of people and a reminder the day before if something is missing.</li><li>110 recipes, plus the ones users write and share.</li><li>&quot;Cook with what you have&quot;: recipes sorted by the ingredients you still need.</li><li>Shared plan and shopping list for up to 8 people, who join with a code.</li><li>Step-by-step cooking mode with timers.</li><li>Ramadan planning with iftar and shour.</li><li>The shopping list works offline and syncs later.</li><li>Light and dark mode.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS, with Riverpod and go_router.</li><li>Node.js and MongoDB API with user accounts and shared households.</li><li>Automated tests for the app and the API.</li></ul></div></div>
+</section>
+<section class="app" id="tazkra" style="--bg:#ff3e5f;--ink:#10162b" aria-labelledby="tazkra-t">
+<div class="reel" tabindex="0" role="group" aria-label="Tazkra screens">
+<figure style="--bg:#ff3e5f;--ink:#10162b"><img src="images/tazkra-1-cover-1600.webp" srcset="images/tazkra-1-cover-800.webp 800w, images/tazkra-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Tazkra: Concert tickets with screen-printed posters" loading="lazy" decoding="async"><figcaption>Concert tickets with screen-printed posters</figcaption></figure>
+<figure style="--bg:#ffd9e6;--ink:#10162b"><img src="images/tazkra-2-1600.webp" srcset="images/tazkra-2-800.webp 800w, images/tazkra-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Tazkra: Posters you want to swipe through" loading="lazy" decoding="async"><figcaption>Posters you want to swipe through</figcaption></figure>
+<figure style="--bg:#161a3a;--ink:#fff"><img src="images/tazkra-3-1600.webp" srcset="images/tazkra-3-800.webp 800w, images/tazkra-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Tazkra: Pick a seat, tear the ticket" loading="lazy" decoding="async"><figcaption>Pick a seat, tear the ticket</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Tazkra screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Tazkra screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="tazkra-t">Tazkra</h2><p class="lead">Tazkra sells concert tickets, and each concert gets its own screen-printed poster.</p></div>
+<div><h3>What it does</h3><ul><li>Swipe through the posters, or browse by date.</li><li>Event page with the program and the prices.</li><li>Seat map to choose where to sit.</li><li>Payment, then a ticket that prints on screen.</li><li>Paper-like tickets that tear at the door.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>Print effects drawn by the app.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+<section class="app" id="smart-syndic" style="--bg:#0d47a1;--ink:#fff" aria-labelledby="smart-syndic-t">
+<div class="reel" tabindex="0" role="group" aria-label="Smart Syndic screens">
+<figure style="--bg:#0d47a1;--ink:#fff"><img src="images/smart-syndic-1-cover-1600.webp" srcset="images/smart-syndic-1-cover-800.webp 800w, images/smart-syndic-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Smart Syndic: Building management app for managers and owners" loading="lazy" decoding="async"><figcaption>Building management app for managers and owners</figcaption></figure>
+<figure style="--bg:#dce8fa;--ink:#10162b"><img src="images/smart-syndic-2-payments-1600.webp" srcset="images/smart-syndic-2-payments-800.webp 800w, images/smart-syndic-2-payments-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Smart Syndic: See who has paid, and who is late" loading="lazy" decoding="async"><figcaption>See who has paid, and who is late</figcaption></figure>
+<figure style="--bg:#ddf2de;--ink:#10162b"><img src="images/smart-syndic-3-receipts-1600.webp" srcset="images/smart-syndic-3-receipts-800.webp 800w, images/smart-syndic-3-receipts-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Smart Syndic: A receipt for every payment" loading="lazy" decoding="async"><figcaption>A receipt for every payment</figcaption></figure>
+<figure style="--bg:#ffebcf;--ink:#10162b"><img src="images/smart-syndic-4-complaints-1600.webp" srcset="images/smart-syndic-4-complaints-800.webp 800w, images/smart-syndic-4-complaints-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Smart Syndic: Complaints and votes in one place" loading="lazy" decoding="async"><figcaption>Complaints and votes in one place</figcaption></figure>
+<figure style="--bg:#0e2a57;--ink:#fff"><img src="images/smart-syndic-5-languages-1600.webp" srcset="images/smart-syndic-5-languages-800.webp 800w, images/smart-syndic-5-languages-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Smart Syndic: Arabic and French, light and dark" loading="lazy" decoding="async"><figcaption>Arabic and French, light and dark</figcaption></figure>
+<figure style="--bg:#0d47a1;--ink:#fff"><img src="images/smart-syndic-6-1600.webp" srcset="images/smart-syndic-6-800.webp 800w, images/smart-syndic-6-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Smart Syndic: One announcement reaches the whole building" loading="lazy" decoding="async"><figcaption>One announcement reaches the whole building</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Smart Syndic screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 6</span><button type="button" data-d="1" aria-label="Next Smart Syndic screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="smart-syndic-t">Smart Syndic</h2><p class="lead">In many buildings, the manager still collects the monthly fees in cash and tracks everything on paper. Smart Syndic puts payments, complaints and votes in one app.</p><p>Still in progress.</p></div>
+<div><h3>What it does</h3><ul><li>The manager sets the fee rules (fixed, by share, equal or by surface) and records full or partial payments.</li><li>Every payment gets a receipt, sent on WhatsApp or shared as a PDF.</li><li>Owners see what they paid, what is left to pay and the building's expenses.</li><li>Residents report a problem with photos and follow its status.</li><li>General meetings have an agenda and an online vote.</li><li>The manager sends announcements to the whole building, and residents choose their notifications.</li><li>Arabic (right to left) and French, light and dark mode.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS, with Provider.</li><li>Node.js, Express and MongoDB API, with a role for each type of user.</li><li>Automated tests for the app and the API.</li></ul></div></div>
+</section>
+<section class="app" id="kursi-3d" style="--bg:#f8cb4b;--ink:#10162b" aria-labelledby="kursi-3d-t">
+<div class="reel" tabindex="0" role="group" aria-label="Kursi screens">
+<figure style="--bg:#f8cb4b;--ink:#10162b"><img src="images/kursi-3d-1-cover-1600.webp" srcset="images/kursi-3d-1-cover-800.webp 800w, images/kursi-3d-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Kursi: Furniture store with 3D products" loading="lazy" decoding="async"><figcaption>Furniture store with 3D products</figcaption></figure>
+<figure style="--bg:#f6b0c5;--ink:#10162b"><img src="images/kursi-3d-2-1600.webp" srcset="images/kursi-3d-2-800.webp 800w, images/kursi-3d-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Kursi: Turn the chair around before you buy it" loading="lazy" decoding="async"><figcaption>Turn the chair around before you buy it</figcaption></figure>
+<figure style="--bg:#c1dbf5;--ink:#10162b"><img src="images/kursi-3d-3-1600.webp" srcset="images/kursi-3d-3-800.webp 800w, images/kursi-3d-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Kursi: From the cart to the delivery slot" loading="lazy" decoding="async"><figcaption>From the cart to the delivery slot</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Kursi screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Kursi screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="kursi-3d-t">Kursi</h2><p class="lead">People hesitate to buy furniture online because they cannot walk around it. In Kursi, they can turn every product with a finger.</p></div>
+<div><h3>What it does</h3><ul><li>A showroom where each product has its own room and color.</li><li>Drag to rotate, change the fabric, show the measures.</li><li>Catalog with search and filters.</li><li>Cart, address, delivery day and card form.</li><li>Light and dark themes.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>Products rendered from 3D models, ready to be replaced by yours.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+<section class="app" id="moudi" style="--bg:#bba8ff;--ink:#10162b" aria-labelledby="moudi-t">
+<div class="reel" tabindex="0" role="group" aria-label="Moudi screens">
+<figure style="--bg:#bba8ff;--ink:#10162b"><img src="images/moudi-1-cover-1600.webp" srcset="images/moudi-1-cover-800.webp 800w, images/moudi-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Moudi: Mood journal and small habits, with its own API" loading="lazy" decoding="async"><figcaption>Mood journal and small habits, with its own API</figcaption></figure>
+<figure style="--bg:#ff805d;--ink:#10162b"><img src="images/moudi-2-1600.webp" srcset="images/moudi-2-800.webp 800w, images/moudi-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Moudi: One page a day, in two seconds" loading="lazy" decoding="async"><figcaption>One page a day, in two seconds</figcaption></figure>
+<figure style="--bg:#7fddb4;--ink:#10162b"><img src="images/moudi-3-1600.webp" srcset="images/moudi-3-800.webp 800w, images/moudi-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Moudi: See what changes your mood" loading="lazy" decoding="async"><figcaption>See what changes your mood</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Moudi screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Moudi screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="moudi-t">Moudi</h2><p class="lead">Moudi is a mood journal with small daily habits, and characters that change face with you.</p></div>
+<div><h3>What it does</h3><ul><li>One page a day: mood, title, text, topics and a photo.</li><li>Calendar, search and filter by mood.</li><li>Habits with a goal, an icon and a color.</li><li>A review with streaks, averages and what goes with good or bad days.</li><li>Guided breathing and an evening reminder.</li><li>Works offline and syncs when the connection is back.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>Node.js, Express and MongoDB API with accounts, photos and data export.</li><li>Automated tests for the app and the API.</li></ul></div></div>
+</section>
+<section class="app" id="sarraf" style="--bg:#053b30;--ink:#fff" aria-labelledby="sarraf-t">
+<div class="reel" tabindex="0" role="group" aria-label="Sarraf screens">
+<figure style="--bg:#053b30;--ink:#fff"><img src="images/sarraf-1-cover-1600.webp" srcset="images/sarraf-1-cover-800.webp 800w, images/sarraf-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Sarraf: Banking app drawn like a banknote" loading="lazy" decoding="async"><figcaption>Banking app drawn like a banknote</figcaption></figure>
+<figure style="--bg:#bfe6d3;--ink:#10162b"><img src="images/sarraf-2-1600.webp" srcset="images/sarraf-2-800.webp 800w, images/sarraf-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Sarraf: Money sent with one long press" loading="lazy" decoding="async"><figcaption>Money sent with one long press</figcaption></figure>
+<figure style="--bg:#ffc9d3;--ink:#10162b"><img src="images/sarraf-3-1600.webp" srcset="images/sarraf-3-800.webp 800w, images/sarraf-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Sarraf: Know where the month went" loading="lazy" decoding="async"><figcaption>Know where the month went</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Sarraf screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Sarraf screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="sarraf-t">Sarraf</h2><p class="lead">Sarraf is a banking app that borrows its look from the engravings on banknotes.</p></div>
+<div><h3>What it does</h3><ul><li>Balance and history on one screen.</li><li>Send money to a contact with a long press.</li><li>Several cards, monthly limit and card lock.</li><li>Spending by month, by category and by day.</li><li>PIN screen and receipts.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>Engravings drawn and animated in code.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+<section class="app" id="mida" style="--bg:#d9331f;--ink:#fff" aria-labelledby="mida-t">
+<div class="reel" tabindex="0" role="group" aria-label="Mida screens">
+<figure style="--bg:#d9331f;--ink:#fff"><img src="images/mida-1-cover-1600.webp" srcset="images/mida-1-cover-800.webp 800w, images/mida-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Mida: Food ordering app where the plates spin" loading="lazy" decoding="async"><figcaption>Food ordering app where the plates spin</figcaption></figure>
+<figure style="--bg:#fdebee;--ink:#10162b"><img src="images/mida-2-1600.webp" srcset="images/mida-2-800.webp 800w, images/mida-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Mida: The dish comes first" loading="lazy" decoding="async"><figcaption>The dish comes first</figcaption></figure>
+<figure style="--bg:#eff4df;--ink:#10162b"><img src="images/mida-3-1600.webp" srcset="images/mida-3-800.webp 800w, images/mida-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Mida: Order in, or book a table" loading="lazy" decoding="async"><figcaption>Order in, or book a table</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Mida screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Mida screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="mida-t">Mida</h2><p class="lead">In Mida the dish comes first: swipe the table and the plate, the cloth and the colors change.</p></div>
+<div><h3>What it does</h3><ul><li>Menu with one full screen for each dish.</li><li>Portion size and extras, with the price updated as you choose.</li><li>Cart with tip and cutlery options.</li><li>Live order tracking.</li><li>Table booking.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>Tablecloths drawn in code, one for each dish.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+<section class="app" id="kimma" style="--bg:#a9d6ef;--ink:#10162b" aria-labelledby="kimma-t">
+<div class="reel" tabindex="0" role="group" aria-label="Kimma screens">
+<figure style="--bg:#a9d6ef;--ink:#10162b"><img src="images/kimma-1-cover-1600.webp" srcset="images/kimma-1-cover-800.webp 800w, images/kimma-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Kimma: Hiking app with mountains in 3D" loading="lazy" decoding="async"><figcaption>Hiking app with mountains in 3D</figcaption></figure>
+<figure style="--bg:#0f2f3d;--ink:#fff"><img src="images/kimma-2-1600.webp" srcset="images/kimma-2-800.webp 800w, images/kimma-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Kimma: Turn the mountain to read the trail" loading="lazy" decoding="async"><figcaption>Turn the mountain to read the trail</figcaption></figure>
+<figure style="--bg:#ffd9c7;--ink:#10162b"><img src="images/kimma-3-1600.webp" srcset="images/kimma-3-800.webp 800w, images/kimma-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Kimma: Every outing is kept" loading="lazy" decoding="async"><figcaption>Every outing is kept</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Kimma screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Kimma screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="kimma-t">Kimma</h2><p class="lead">Kimma helps hikers choose a summit by turning the mountain in their hands.</p></div>
+<div><h3>What it does</h3><ul><li>3D mountains to rotate, with the trail and the time of day.</li><li>Hike page with distance, climb and duration.</li><li>A live walk screen with progress and next stop.</li><li>Search by summit, area or difficulty.</li><li>A log of what you climbed each month.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>Relief computed in the app, without a 3D engine to install.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+<section class="app" id="sekka" style="--bg:#2a1650;--ink:#fff" aria-labelledby="sekka-t">
+<div class="reel" tabindex="0" role="group" aria-label="Sekka screens">
+<figure style="--bg:#2a1650;--ink:#fff"><img src="images/sekka-1-cover-1600.webp" srcset="images/sekka-1-cover-800.webp 800w, images/sekka-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Sekka: Delivery and navigation app for couriers" loading="lazy" decoding="async"><figcaption>Delivery and navigation app for couriers</figcaption></figure>
+<figure style="--bg:#b7a6f7;--ink:#10162b"><img src="images/sekka-2-1600.webp" srcset="images/sekka-2-800.webp 800w, images/sekka-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Sekka: Navigation in a 3D city" loading="lazy" decoding="async"><figcaption>Navigation in a 3D city</figcaption></figure>
+<figure style="--bg:#ffc21a;--ink:#10162b"><img src="images/sekka-3-1600.webp" srcset="images/sekka-3-800.webp 800w, images/sekka-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Sekka: The whole round in one app" loading="lazy" decoding="async"><figcaption>The whole round in one app</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Sekka screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Sekka screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="sekka-t">Sekka</h2><p class="lead">Sekka is the app a courier keeps open all day: the round, the road and the earnings.</p></div>
+<div><h3>What it does</h3><ul><li>Delivery offers to accept or refuse.</li><li>The round with stops in order and time slots.</li><li>Turn-by-turn screen in a 3D city.</li><li>Road reports, chat with the customer and proof of delivery.</li><li>Earnings and planning.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>A 3D city drawn by the app, with demo routes. A real map and GPS can be connected.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+<section class="app" id="chrit" style="--bg:#2f55ab;--ink:#fff" aria-labelledby="chrit-t">
+<div class="reel" tabindex="0" role="group" aria-label="Chrit screens">
+<figure style="--bg:#2f55ab;--ink:#fff"><img src="images/chrit-1-cover-1600.webp" srcset="images/chrit-1-cover-800.webp 800w, images/chrit-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Chrit: Music player built around cassettes" loading="lazy" decoding="async"><figcaption>Music player built around cassettes</figcaption></figure>
+<figure style="--bg:#dce2e8;--ink:#10162b"><img src="images/chrit-2-1600.webp" srcset="images/chrit-2-800.webp 800w, images/chrit-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Chrit: The reels really turn" loading="lazy" decoding="async"><figcaption>The reels really turn</figcaption></figure>
+<figure style="--bg:#ff6a13;--ink:#10162b"><img src="images/chrit-3-1600.webp" srcset="images/chrit-3-800.webp 800w, images/chrit-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Chrit: Make a tape for someone" loading="lazy" decoding="async"><figcaption>Make a tape for someone</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Chrit screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Chrit screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="chrit-t">Chrit</h2><p class="lead">Chrit is a music player that brings back the cassette: a shelf of tapes, two sides and a label written by hand.</p></div>
+<div><h3>What it does</h3><ul><li>A shelf where each tape slides out.</li><li>A player with turning reels, counter and needle.</li><li>A tape maker: length, both sides, title and note.</li><li>Tapes to lend to a friend.</li><li>A listening journal.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>Reels, counter and needle follow the playback position. The demo has no sound, an audio player can be connected.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+<section class="app" id="fripa" style="--bg:#fab6cf;--ink:#10162b" aria-labelledby="fripa-t">
+<div class="reel" tabindex="0" role="group" aria-label="Fripa screens">
+<figure style="--bg:#fab6cf;--ink:#10162b"><img src="images/fripa-1-cover-1600.webp" srcset="images/fripa-1-cover-800.webp 800w, images/fripa-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Fripa: Second-hand clothes store with real fabric" loading="lazy" decoding="async"><figcaption>Second-hand clothes store with real fabric</figcaption></figure>
+<figure style="--bg:#d9eabf;--ink:#10162b"><img src="images/fripa-2-1600.webp" srcset="images/fripa-2-800.webp 800w, images/fripa-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Fripa: Pull the dress, the fabric follows" loading="lazy" decoding="async"><figcaption>Pull the dress, the fabric follows</figcaption></figure>
+<figure style="--bg:#ee2f7b;--ink:#10162b"><img src="images/fripa-3-1600.webp" srcset="images/fripa-3-800.webp 800w, images/fripa-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Fripa: Sell what you no longer wear" loading="lazy" decoding="async"><figcaption>Sell what you no longer wear</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Fripa screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Fripa screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="fripa-t">Fripa</h2><p class="lead">Fripa is a second-hand clothes store where the clothes hang on a line and move like real fabric.</p></div>
+<div><h3>What it does</h3><ul><li>Pull a dress, let the wind lift it, take it off the line to buy it.</li><li>Outfits with the pieces to get the same look.</li><li>Make an offer on the price.</li><li>Sell your own clothes: type, fabric, size and price.</li><li>Basket and pick-up day at the market.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>Cloth physics written for the app.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+<section class="app" id="jaw" style="--bg:#a8d8f3;--ink:#10162b" aria-labelledby="jaw-t">
+<div class="reel" tabindex="0" role="group" aria-label="Jaw screens">
+<figure style="--bg:#a8d8f3;--ink:#10162b"><img src="images/jaw-1-cover-1600.webp" srcset="images/jaw-1-cover-800.webp 800w, images/jaw-1-cover-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Jaw: Weather app with a living sky" loading="lazy" decoding="async"><figcaption>Weather app with a living sky</figcaption></figure>
+<figure style="--bg:#ffc98f;--ink:#10162b"><img src="images/jaw-2-1600.webp" srcset="images/jaw-2-800.webp 800w, images/jaw-2-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Jaw: Drag the sun to change the hour" loading="lazy" decoding="async"><figcaption>Drag the sun to change the hour</figcaption></figure>
+<figure style="--bg:#0e1b4d;--ink:#fff"><img src="images/jaw-3-1600.webp" srcset="images/jaw-3-800.webp 800w, images/jaw-3-1600.webp 1600w" sizes="(max-width:700px) 170vw, 1200px" width="1600" height="1200" alt="Jaw: Ten days, read at a glance" loading="lazy" decoding="async"><figcaption>Ten days, read at a glance</figcaption></figure>
+</div>
+<div class="nav"><button type="button" data-d="-1" aria-label="Previous Jaw screen" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">1 of 3</span><button type="button" data-d="1" aria-label="Next Jaw screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="text"><div><h2 id="jaw-t">Jaw</h2><p class="lead">Jaw shows the weather as you would see it from the window: drag the sun and the sky changes hour by hour.</p></div>
+<div><h3>What it does</h3><ul><li>A sky computed for each place and hour, with clouds, rain and moon.</li><li>A plain sentence that says what to expect.</li><li>Ten days as strips of sky.</li><li>Several places, each with its own landscape.</li><li>Moon calendar and weather alerts.</li></ul></div><div><h3>How it is built</h3><ul><li>One Flutter codebase for Android and iOS.</li><li>The sky is a shader that runs on the phone. A weather service can be connected.</li><li>Colors, fonts, corners and animation speed in one configuration file.</li><li>Automated tests that open the screens.</li></ul></div></div>
+</section>
+</main>
+<footer>
+<h2>Do you have an app in mind?</h2>
+<p>Tell me what it should do and who it is for. You can find me on <a href="https://github.com/firassalemm94">GitHub</a>.</p>
+</footer>
+<script>
+document.querySelectorAll('.app').forEach(function(app){
+  var reel=app.querySelector('.reel'),slides=reel.children,btns=app.querySelectorAll('button'),count=app.querySelector('.nav span'),at=0;
+  function show(i){
+    if(i===at)return;
+    at=i;
+    app.style.setProperty('--bg',slides[i].style.getPropertyValue('--bg'));
+    app.style.setProperty('--ink',slides[i].style.getPropertyValue('--ink'));
+    count.textContent=(i+1)+' of '+slides.length;
+    btns[0].disabled=i===0;
+    btns[1].disabled=i===slides.length-1;
+  }
+  reel.addEventListener('scroll',function(){show(Math.round(reel.scrollLeft/reel.clientWidth))},{passive:true});
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    reel.scrollTo({left:(at+Number(b.dataset.d))*reel.clientWidth,behavior:still?'auto':'smooth'});
+  })});
+});
+</script>
+</body>
+</html>
