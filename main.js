@@ -3,7 +3,9 @@ const track = document.querySelector('.track');
 const phone = document.querySelector('.phone');
 const scenes = [...document.querySelectorAll('.scene')];
 const screens = [...document.querySelectorAll('.screen')];
-const [backward, forward] = document.querySelectorAll('[data-turn]');
+const turner = document.querySelector('.turner');
+const [backward, forward] = turner.children;
+const lastApp = scenes.findIndex((scene) => scene.id === 'work') - 1;
 const bar = document.querySelector('.bar');
 const sections = [...bar.children];
 const themeColor = document.querySelector('meta[name="theme-color"]');
@@ -78,7 +80,8 @@ function mark(index) {
 }
 
 function label() {
-  const following = scenes[shown + 1];
+  const following = shown < lastApp && scenes[shown + 1];
+  turner.hidden = shown > lastApp;
   backward.disabled = shown === 0;
   forward.querySelector('span').textContent = following
     ? `Next: ${following.querySelector('.name').textContent}`
@@ -163,9 +166,10 @@ function goTo(index) {
 }
 
 function turn(offset) {
-  const next = Math.round(scrollY / stepHeight()) + offset;
-  if (next < 0) return;
-  if (next > last) goTo(0);
+  const current = Math.round(scrollY / stepHeight());
+  const next = current + offset;
+  if (next < 0 || current > lastApp) return;
+  if (next > lastApp) goTo(0);
   else scrollTo({ top: next * stepHeight(), behavior: 'instant' });
   wake();
 }
